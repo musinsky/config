@@ -1,5 +1,5 @@
 <!-- markdownlint-disable MD033 MD041-->
-<p align="right">last edit: 2026-11-21</p>
+<p align="right">last edit: 2026-12-01</p>
 <!-- markdownlint-enable  MD033 MD041-->
 <!-- markdownlint-disable MD014-->
 
@@ -112,6 +112,12 @@ rm -rf "$HOME/.vscode-server/"          # dirs: 'cli', 'data' and 'extensions'
 # GitHub Copilot
 rm -rf "$HOME/.cache/copilot/"
 rm -rf "$HOME/.copilot/"
+# Anthropic Claude
+rm -rf "$HOME/.cache/claude-cli-nodejs/"
+rm -rf "$HOME/.claude/"
+rm -rf "$HOME/.claude.json"
+# OpenAI Codex
+rm -rf "$HOME/.codex/"
 ```
 
 - **`$HOME/.config/Code/User/`** dir with default (built-in) profile
