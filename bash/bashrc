@@ -57,7 +57,7 @@ alias llt-full='ls -l --time-style="+%F %T.%N %:z"' # full-time/full-iso equival
 #alias llt='ls -l --time-style="+%F %H:%M:%S $tsf_newline%F %H:%M:%S^"'
 complete -F _muke_ll_completion ll lls llt
 
-alias grep='grep -i'   # --no-ignore-case overrides -i, --ignore-case
+alias grep='grep --color=auto -i'   # --no-ignore-case overrides -i, --ignore-case
 alias dnf='sudo dnf'
 alias cp='cp -p'
 alias scp='scp -p'
