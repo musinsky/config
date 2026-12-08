@@ -1,6 +1,6 @@
 ;; -*- lexical-binding: t; -*-
 
-;; 2026-11-24
+;; 2026-12-09
 ;; https://github.com/musinsky/config/tree/master/Emacs
 
 ;; help: C-h b, C-h f, C-h k (C-h c), C-h v or general C-h ? (bound) F1 ?
@@ -61,7 +61,7 @@
 ;; https://www.emacswiki.org/emacs/FrameTitle
 (when (display-graphic-p) ; don't set-frame-size in text terminal
   (set-frame-position (selected-frame) -1 0) ; in pixels (0 0 is left top)
-  (set-frame-size (selected-frame) 105 52)   ; in characters (set font before)
+  (set-frame-size (selected-frame) 126 50)   ; in characters (set font before)
   (setq frame-title-format
         '((:eval (if (buffer-file-name)
                      (abbreviate-file-name (buffer-file-name))
