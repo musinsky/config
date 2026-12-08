@@ -1,4 +1,4 @@
-# 2026-10-17
+# 2026-12-08
 # https://github.com/musinsky/config/blob/master/bash/bashrc.root
 
 ### default (file '/usr/share/rootfiles/.bashrc') ###
@@ -24,7 +24,7 @@ HISTSIZE=99999       # memory
 export EDITOR='emacs -nw'
 export LESSHISTFILE=-
 export LC_COLLATE=C   # string sorting and comparison (ls, grep, etc.)
-export LS_COLORS=$LS_COLORS:'di=01;30:'   # bold black dirname color
+# export LS_COLORS=$LS_COLORS:'di=01;30:'   # bold black dirname color
 
 alias rm='rm -i'
 alias cp='cp -ip'

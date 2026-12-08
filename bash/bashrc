@@ -1,4 +1,4 @@
-# 2026-12-02
+# 2026-12-08
 # https://github.com/musinsky/config/blob/master/bash/bashrc
 
 ### default (file '/etc/skel/.bashrc') ###
@@ -38,7 +38,7 @@ export LC_COLLATE='C'               # string sorting and comparison (ls, grep, e
 export LC_MEASUREMENT='sk_SK.UTF-8' # metric system
 export LC_PAPER='sk_SK.UTF-8'       # A4
 
-export LS_COLORS=$LS_COLORS:'di=01;30:'   # bold black dirname color
+# export LS_COLORS=$LS_COLORS:'di=01;30:'   # bold black dirname color
 # LC_COLLATE: sorting results of filename expansion (LC_COLLATE=C)
 alias ls='ls --color=auto --group-directories-first --time-style="+%F %T"'
 # LC_NUMERIC: number formatting (thousands separator)
