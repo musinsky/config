@@ -1,5 +1,5 @@
 # TeX Live 2026
-# https://github.com/musinsky/config/tree/master/TeXLive/texlive.profile
+# https://github.com/musinsky/config/blob/master/TeXLive/texlive.profile
 #
 # /opt/texlive/2026/tlpkg/texlive.profile
 
