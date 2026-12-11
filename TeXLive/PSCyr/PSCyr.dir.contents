@@ -1,11 +1,22 @@
-# 2023-03-16
+# 2026-12-12
 
-ftp://scon155.phys.msu.su/pub/russian/psfonts/0.4d-beta/
+# ftp://scon155.phys.msu.su/pub/russian/psfonts/0.4d-beta/
 
-ftp> pwd
-257 "/pub/russian/psfonts/0.4d-beta" is the current directory
+$ ftp scon155.phys.msu.su
+Connected to scon155.phys.msu.su (93.180.52.227).
+220 (vsFTPd 3.0.5)
+Name (scon155.phys.msu.su:musinsky): anonymous
+331 Please specify the password.
+Password:   # 'ftp@' or 'joe@'
+230 Login successful.
+Remote system type is UNIX.
+Using binary mode to transfer files.
+ftp> cd /pub/russian/psfonts/0.4d-beta/
+250 Directory successfully changed.
+ftp> passive
+Passive mode off.
 ftp> dir
-227 Entering Passive Mode (93,180,52,227,173,39).
+200 PORT command successful. Consider using PASV.
 150 Here comes the directory listing.
 -rw-r--r--    1 0        0            3865 Oct 15  2004 ChangeLog
 -rw-r--r--    1 0        0             323 Jul 16  2003 LICENSE
@@ -21,3 +32,5 @@ drwxr-xr-x    2 0        0            4096 Mar 23  2004 T2D
 -rw-r--r--    1 0        0           46072 Oct 16  2004 manifest.txt
 226 Directory send OK.
 ftp>
+
+$ curl -v --ftp-port - ftp://scon155.phys.msu.su/pub/russian/psfonts/0.4d-beta/
