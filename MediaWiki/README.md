@@ -1,3 +1,15 @@
+<!-- markdownlint-disable MD033 MD041-->
+<p align="right">last edit: 2026-12-14</p>
+<!-- markdownlint-enable  MD033 MD041-->
+
 ## MediaWiki
 
-More info on https://muke.saske.sk/wiki/MediaWiki
+More info on <https://muke.saske.sk/wiki/MediaWiki>
+
+### webfiles
+
+```plain
+sudo curl -P /etc/httpd/conf.d/ -O https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.conf
+sudo mkdir /opt/webfiles/
+sudo curl -P /opt/webfiles/ -O https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.css
+```
