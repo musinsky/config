@@ -9,7 +9,9 @@ More info on <https://muke.saske.sk/wiki/MediaWiki>
 ### webfiles
 
 ```plain
-sudo curl -P /etc/httpd/conf.d/ -O https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.conf
+sudo curl --output-dir /etc/httpd/conf.d/ --remote-name \
+     https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.conf
 sudo mkdir /opt/webfiles/
-sudo curl -P /opt/webfiles/ -O https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.css
+sudo curl --output-dir /opt/webfiles/ --remote-name \
+     https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.css
 ```
