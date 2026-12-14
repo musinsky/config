@@ -14,4 +14,6 @@ sudo curl --output-dir /etc/httpd/conf.d/ --remote-name \
 sudo mkdir /opt/webfiles/
 sudo curl --output-dir /opt/webfiles/ --remote-name \
      https://raw.githubusercontent.com/musinsky/config/master/MediaWiki/webfiles.css
+
+sudo systemctl restart httpd.service
 ```
